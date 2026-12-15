@@ -1,0 +1,26 @@
+root@e960ac230a73:/data# redis-cli
+127.0.0.1:6379> KEYS*
+(error) ERR unknown command 'KEYS*'
+127.0.0.1:6379> KEYS *
+1) "added_todos"
+127.0.0.1:6379> GET "added_todos"
+"1"
+127.0.0.1:6379> SET "added_todos" 9001
+OK
+127.0.0.1:6379> GET "added_todos"
+"90011"
+127.0.0.1:6379> SET "added_todos" 9001
+OK
+127.0.0.1:6379> GET "added_todos"
+"9002"
+127.0.0.1:6379> DEL "added_todos"
+(integer) 1
+127.0.0.1:6379> GET "added_todos"
+"NaN"
+127.0.0.1:6379> DEL "added_todos"
+(integer) 1
+127.0.0.1:6379> GET "added_todos"
+"1"
+127.0.0.1:6379> GET "added_todos"
+"2"
+127.0.0.1:6379> 
