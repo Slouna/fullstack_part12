@@ -31,9 +31,10 @@ const findByIdMiddleware = async (req, res, next) => {
 }
 
 /* DELETE todo. */
+//fixed this too because it was not working
 singleRouter.delete('/', async (req, res) => {
-  await req.todo.delete()  
-  res.sendStatus(200);
+  await Todo.findByIdAndDelete(req.todo.id);
+  res.sendStatus(204);
 });
 
 /* GET todo. */
