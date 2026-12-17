@@ -12,7 +12,7 @@ RUN npm run test
 
 FROM test-stage AS build-stage
 
-ENV VITE_BACKEND_URL='http://localhost:3000/'
+ENV VITE_BACKEND_URL='/api'
 
 
 
